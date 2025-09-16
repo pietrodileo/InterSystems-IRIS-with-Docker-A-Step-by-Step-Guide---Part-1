@@ -1,0 +1,18 @@
+# docker-compose.yml     
+services:
+  iris:
+    container_name: my-iris
+    image: intersystems/iris-community:latest-cd
+    build: . # this tells to Docker Compose to build the image from Dockerfile in current folder
+    init: true
+    volumes:
+      # System/persistent data (IRIS installation, databases, etc.)
+      # On Windows, you can use either: "C:\\InterSystems\\DockerTest:/durable"
+      - C:/InterSystems/DockerTest:/durable
+    ports:
+      - "9092:52773"  # Management Portal / REST APIs
+      - "9091:1972"   # SuperServer port
+    environment:
+      - ISC_DATA_DIRECTORY=/durable/iris
+    # Use the password file to log within the container
+    command: --password-file /durable/password/password.txt
