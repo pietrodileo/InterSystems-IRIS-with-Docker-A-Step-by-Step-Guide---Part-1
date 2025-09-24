@@ -2,8 +2,10 @@
 services:
   iris:
     container_name: my-iris
-    image: intersystems/iris-community:latest-cd
-    build: . # this tells to Docker Compose to build the image from Dockerfile in current folder
+    build: # this tells Docker to build a new image based on the one specified in the Dockerfile
+      context: .        # build the image from local Dockerfile
+      dockerfile: Dockerfile
+    image: my-modified-iris-image:latest   # give the new image a new tag to avoid overriding the base image
     init: true
     volumes:
       # System/persistent data (IRIS installation, databases, etc.)
