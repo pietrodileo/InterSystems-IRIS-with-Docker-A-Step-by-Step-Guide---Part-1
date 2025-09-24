@@ -1,6 +1,6 @@
 # Running InterSystems IRIS with Docker: A Step-by-Step Guide - Part 1: From the Basics to Custom Dockerfile
 
-This repository contains the source code and examples from **Article 1: From the Basics to Custom Code**, where we explore how to run [InterSystems IRIS](https://www.intersystems.com/products/intersystems-iris/) in Docker.
+This repository contains the source code and examples from [**Article 1: From the Basics to Custom Code**](https://community.intersystems.com/post/running-intersystems-iris-docker-step-step-guide-part-1-basics-custom-dockerfile), where we explore how to run [InterSystems IRIS](https://www.intersystems.com/products/intersystems-iris/) in Docker.
 
 ---
 
@@ -64,3 +64,4 @@ Expected output:
 ```
 Hi mom!
 ```
+
